@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-13T10:15:21Z",
+  "sha": "7cb4a7e54d381da136c39422bd7969017c8ce926",
+  "items": [
+   "Ẩn app lúc đang đọc bill thì máy chủ vẫn đọc tiếp tới khi xong",
+   "Nếu app bị tắt giữa chừng, mở lại app là tự đọc nốt các bill còn dở"
+  ]
+ },
+ {
   "at": "2026-12-13T10:07:43Z",
   "sha": "70861607bf7af25f53745f2b54db7d66ac3de270",
   "items": [
