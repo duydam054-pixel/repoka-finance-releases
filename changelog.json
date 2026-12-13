@@ -1,5 +1,39 @@
 [
  {
+  "at": "2026-12-13T09:20:40Z",
+  "sha": "da67768f2f2ff33a9c22b7f36c0542529eb11da3",
+  "items": [
+   "Tên Repoka Finance trên thanh tiêu đề",
+   "Sửa vòng tròn Chi theo nhóm bị cắt"
+  ]
+ },
+ {
+  "at": "2026-12-13T09:17:13Z",
+  "sha": "b278fe9e6dfd9beb5986c909bbbf3b411ae6cf0b",
+  "items": [
+   "Bill gửi lại báo \"Bill này đã được cập nhật trước đó, bỏ qua\"",
+   "Ngày giờ trên bill luôn đọc theo ngày/tháng/năm, không còn bị đảo ngày và tháng",
+   "Khi máy chủ AI quá tải, app tự thử lại thay vì báo lỗi ngay"
+  ]
+ },
+ {
+  "at": "2026-12-13T09:10:40Z",
+  "sha": "cd5bee43e2319572d6cdee915f716a000a7824cf",
+  "items": [
+   "Số tiền hiển thị dùng dấu phẩy",
+   "App khóa lại sau 15 phút ở nền",
+   "Sửa nút lọc bị cắt trong Sổ giao dịch"
+  ]
+ },
+ {
+  "at": "2026-12-13T09:06:50Z",
+  "sha": "e23d7f72be1e7c779524c0ff1b67d8daeb3a4bf7",
+  "items": [
+   "Tự động cập nhật giờ tự cài khi thoát app",
+   "Màn đăng nhập chào bằng tên hiển thị"
+  ]
+ },
+ {
   "at": "2026-12-13T08:08:07Z",
   "sha": "e0a3892195aa73e3c3723c608b0a3ba0bec0e434",
   "items": [
@@ -12,50 +46,45 @@
   "at": "2026-12-13T08:07:42Z",
   "sha": "1be8e29b3b2dda35670420501fc43a1cc35466ae",
   "items": [
-   "Đọc ảnh bill chuyển khoản: bấm + rồi chọn Ảnh bill, chụp hoặc chọn nhiều ảnh một lần",
-   "App tự đọc số tiền, người nhận, ngày giờ và nội dung, đưa vào Chờ duyệt để anh soát rồi duyệt",
-   "Ảnh chưa đọc được hiện ở đầu Chờ duyệt, bấm Đọc lại hoặc Bỏ ảnh"
+   "Đọc ảnh bill: chụp hoặc chọn nhiều ảnh một lần",
+   "Bill đọc xong vào Chờ duyệt để soát lại"
   ]
  },
  {
   "at": "2026-12-13T04:07:54Z",
   "sha": "2f06573f45e6de9ee04b58a3ff9d6b7a0228790c",
   "items": [
-   "Ô số tiền khi thêm khoản thu cũng dùng dấu phẩy hàng nghìn."
+   "Ô số tiền khoản thu dùng dấu phẩy"
   ]
  },
  {
   "at": "2026-12-13T04:02:57Z",
   "sha": "ca9084bf217c35024f11ce73e1ac106f55da2fb6",
   "items": [
-   "Bấm \"+\" rồi chọn \"Gõ\" để ghi khoản chi: chọn loại chi phí, nhập số tiền và nội dung.",
-   "Số tiền tự thêm dấu phẩy hàng nghìn khi gõ."
+   "Ghi khoản chi bằng cách gõ",
+   "Số tiền tự thêm dấu phẩy"
   ]
  },
  {
   "at": "2026-12-13T03:59:13Z",
   "sha": "28608dad0ad11c4b3435bf64140e0ff7104ad7cf",
   "items": [
-   "Mục Xưng hô trong Cài đặt giờ cho tự nhập cách app gọi mình."
+   "Tự nhập cách app xưng hô"
   ]
  },
  {
   "at": "2026-12-12T14:25:01Z",
   "sha": "eb2c37b7539e4992054cf02071ca5fe11bbff178",
   "items": [
-   "Mở app không còn tự hỏi vân tay, bấm \"Đăng nhập bằng vân tay\" khi muốn vào.",
-   "Màn đăng nhập mới: vân tay, Google, Thoát.",
-   "Chữ trên các nút đã canh giữa.",
-   "Thêm mục Xưng hô trong Cài đặt để chọn app gọi mình là anh, chị hay bạn."
+   "Màn đăng nhập mới, không tự hỏi vân tay",
+   "Chọn cách app xưng hô"
   ]
  },
  {
   "at": "2026-12-12T12:55:59Z",
   "sha": "2dbc40fe5ee540ce9a74ef2064a137c1a5186703",
   "items": [
-   "Ứng dụng tự tải và cài bản mới, không cần tải APK bằng tay nữa",
-   "Thêm công tắc Tự động cập nhật trong Cài đặt",
-   "Đổi tên tab Sổ thành Sổ giao dịch, thông báo lỗi dễ đọc hơn",
+   "App tự tải và cài bản mới",
    "Đăng nhập lại bằng vân tay sau khi đăng xuất"
   ]
  }
