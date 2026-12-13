@@ -11,9 +11,9 @@
   "at": "2026-12-13T09:17:13Z",
   "sha": "b278fe9e6dfd9beb5986c909bbbf3b411ae6cf0b",
   "items": [
-   "Bill gửi lại báo \"Bill này đã được cập nhật trước đó, bỏ qua\"",
-   "Ngày giờ trên bill luôn đọc theo ngày/tháng/năm, không còn bị đảo ngày và tháng",
-   "Khi máy chủ AI quá tải, app tự thử lại thay vì báo lỗi ngay"
+   "Bill gửi lại được tự bỏ qua",
+   "Đọc đúng ngày tháng trên bill",
+   "AI bận thì app tự thử lại"
   ]
  },
  {
@@ -37,9 +37,8 @@
   "at": "2026-12-13T08:08:07Z",
   "sha": "e0a3892195aa73e3c3723c608b0a3ba0bec0e434",
   "items": [
-   "Cài đặt: thêm Xóa tài khoản (xóa hẳn dữ liệu và ảnh bill, cần xác nhận vân tay hoặc PIN)",
-   "Tự cập nhật: kiểm mã của file bản cài trước khi cài, chỉ tải từ nguồn chính thức",
-   "Đăng xuất giữ vân tay: báo lỗi rõ nếu chưa xóa được phiên trên máy"
+   "Thêm Xóa tài khoản trong Cài đặt",
+   "Kiểm tra bản cài trước khi tự cập nhật"
   ]
  },
  {
