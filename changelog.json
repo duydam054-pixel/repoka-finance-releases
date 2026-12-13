@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-13T08:07:42Z",
+  "sha": "1be8e29b3b2dda35670420501fc43a1cc35466ae",
+  "items": [
+   "Đọc ảnh bill chuyển khoản: bấm + rồi chọn Ảnh bill, chụp hoặc chọn nhiều ảnh một lần",
+   "App tự đọc số tiền, người nhận, ngày giờ và nội dung, đưa vào Chờ duyệt để anh soát rồi duyệt",
+   "Ảnh chưa đọc được hiện ở đầu Chờ duyệt, bấm Đọc lại hoặc Bỏ ảnh"
+  ]
+ },
+ {
   "at": "2026-12-13T04:07:54Z",
   "sha": "2f06573f45e6de9ee04b58a3ff9d6b7a0228790c",
   "items": [
