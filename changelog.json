@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-13T12:18:21Z",
+  "sha": "d9cb6a01182bf73efaf123fc9b5bac155faa3852",
+  "items": [
+   "Nói xong im 2 giây là tự dừng; bấm nút đỏ là dừng ngay",
+   "AI hết lượt hoặc lỗi vẫn tách số tiền và nội dung vào Chờ duyệt",
+   "Chờ duyệt có nút Chi/Thu trên từng khoản, chọn xong mở luôn danh sách nhóm"
+  ]
+ },
+ {
   "at": "2026-12-13T10:49:48Z",
   "sha": "e95a374e122f77d687b6cc14f8e5070eb62f2c08",
   "items": [
