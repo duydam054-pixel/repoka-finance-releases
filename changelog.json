@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-13T08:08:07Z",
+  "sha": "e0a3892195aa73e3c3723c608b0a3ba0bec0e434",
+  "items": [
+   "Cài đặt: thêm Xóa tài khoản (xóa hẳn dữ liệu và ảnh bill, cần xác nhận vân tay hoặc PIN)",
+   "Tự cập nhật: kiểm mã của file bản cài trước khi cài, chỉ tải từ nguồn chính thức",
+   "Đăng xuất giữ vân tay: báo lỗi rõ nếu chưa xóa được phiên trên máy"
+  ]
+ },
+ {
   "at": "2026-12-13T08:07:42Z",
   "sha": "1be8e29b3b2dda35670420501fc43a1cc35466ae",
   "items": [
