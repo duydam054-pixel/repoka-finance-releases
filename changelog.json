@@ -1,5 +1,21 @@
 [
  {
+  "at": "2026-12-14T11:58:19Z",
+  "sha": "c32cd0830ae30c02b070ffcdcafbf9d1aeb89876",
+  "items": [
+   "Viết tay: ô viết rộng gần toàn màn hình, thanh công cụ gọn, chỉnh cỡ nét bút",
+   "Sửa lỗi không tải được bộ đọc chữ viết tay",
+   "Nút Ghi vào Chờ duyệt không còn bị thanh điều hướng che"
+  ]
+ },
+ {
+  "at": "2026-12-14T11:42:18Z",
+  "sha": "6af7f49de2f8da571b7c575bddb8964c24303271",
+  "items": [
+   "Viết tay: ô viết rộng gần toàn màn hình, sửa lỗi không tải được bộ đọc chữ"
+  ]
+ },
+ {
   "at": "2026-12-14T10:20:20Z",
   "sha": "066f389fc28bcf4275d3be4d740ba98a9611510a",
   "items": [
