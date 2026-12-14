@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-14T13:14:36Z",
+  "sha": "ec436ea54d3b349c83c03cb9fe2ba893fab11fa8",
+  "items": [
+   "Viết tay: bấm Ghi vào Chờ duyệt là xong gần như ngay, AI cập nhật nội dung, thu/chi và nhóm sau",
+   "Chờ duyệt: thêm nút Xóa cho từng khoản (có hỏi lại)",
+   "Chi tiết giao dịch: xem lại Ảnh viết tay, giữ 30 ngày sau khi duyệt như ảnh bill"
+  ]
+ },
+ {
   "at": "2026-12-14T11:58:19Z",
   "sha": "c32cd0830ae30c02b070ffcdcafbf9d1aeb89876",
   "items": [
