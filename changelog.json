@@ -1,5 +1,20 @@
 [
  {
+  "at": "2026-12-14T09:10:08Z",
+  "sha": "d96c51222be413691ea3d37cd54c225010a5e32c",
+  "items": [
+   "AI chậm thì không phải chờ: sau 15 giây app để AI đọc tiếp ở nền, xong tự hiện trong Chờ duyệt"
+  ]
+ },
+ {
+  "at": "2026-12-14T09:06:05Z",
+  "sha": "4f6ecedd4b776f889aecd832b430966984f34a8f",
+  "items": [
+   "Đọc lại toàn bộ nhanh hơn, không kẹt khi AI chậm",
+   "File CSV ghi đủ số tài khoản, ngày hiển thị đồng nhất"
+  ]
+ },
+ {
   "at": "2026-12-14T08:50:29Z",
   "sha": "158ee50a03a7c15821a5060af19063bc87a8da31",
   "items": [
