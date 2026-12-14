@@ -1,5 +1,31 @@
 [
  {
+  "at": "2026-12-14T08:41:51Z",
+  "sha": "3381083baf0d9e8e755cafc8d56b538d7d852aa7",
+  "items": [
+   "Xuất dữ liệu ra file CSV trong Cài đặt",
+   "Xem đủ số tài khoản bằng nút con mắt, Đọc lại toàn bộ bill trong Chờ duyệt",
+   "Ghi bằng giọng nói nhanh hơn, Chờ duyệt tự hiện khoản vừa nói"
+  ]
+ },
+ {
+  "at": "2026-12-14T08:37:36Z",
+  "sha": "7df9a19312b78d72d3a797c1018913ffab605ce9",
+  "items": [
+   "Ghi bằng giọng nói nhanh hơn: AI chậm thì app tách sơ bộ trước, AI xong tự cập nhật",
+   "Chờ duyệt tự hiện khoản vừa nói, không cần chuyển tab",
+   "Sửa lỗi đăng xuất rồi đăng nhập Google không quay về app"
+  ]
+ },
+ {
+  "at": "2026-12-14T08:28:45Z",
+  "sha": "84e7971d38e3a6e2c087bffd3678af843447cf37",
+  "items": [
+   "Chi tiết giao dịch: bấm con mắt để xem đủ số tài khoản nhận",
+   "Chờ duyệt: nút \"Đọc lại toàn bộ\", dừng gọn khi AI hết lượt"
+  ]
+ },
+ {
   "at": "2026-12-13T14:06:05Z",
   "sha": "5d2d3223b617769def847ce2b2a42e78b06d6970",
   "items": [
