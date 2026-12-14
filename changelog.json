@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-14T14:09:35Z",
+  "sha": "1baa7c0cfeb92794153bdafd1c1b3cb0e7717926",
+  "items": [
+   "Icon app mới: chữ R trắng trên nền teal, màn chờ khi mở app cũng đổi theo",
+   "Kết nối mạng tự kiểm tra định kỳ, không còn treo sau khi để app chạy nền"
+  ]
+ },
+ {
   "at": "2026-12-14T14:04:47Z",
   "sha": "02b7540bc198892184c7ccfe6c38cd9d361e5112",
   "items": [
