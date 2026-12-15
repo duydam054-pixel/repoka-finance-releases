@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-15T10:39:56Z",
+  "sha": "c59124211e6bb534beb144e1e26f270b44b7c1b3",
+  "items": [
+   "Chụp banner: chụp hoặc chọn ảnh, AI đọc cửa hàng, mốc, thời gian; thẻ xác nhận, chỉ Lưu mới tạo chương trình",
+   "AI đọc không được: báo chụp lại, không tạo gì; quá 15 giây thì đọc tiếp, banner đọc xong chờ lưu ở đầu danh sách",
+   "Nhập ngày và Chụp thời gian lưu ngày vào chương trình"
+  ]
+ },
+ {
   "at": "2026-12-15T10:15:56Z",
   "sha": "e673e17b3594a5b8c551743334955a1f657c2a7d",
   "items": [
