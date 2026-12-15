@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-15T10:54:43Z",
+  "sha": "5974f6a799242929d1e88091d2ef479057303fc8",
+  "items": [
+   "Sửa bản nháp và Sửa giao dịch có khối Chương trình tích lũy: cửa hàng của bill, công tắc Tính vào chương trình, ô số lượng cho chương trình số lượng, tiến độ sau bill",
+   "Chọn hoặc đổi cửa hàng ngay trên bill (bill tiền mặt và chuyển khoản), hoặc chọn Không thuộc cửa hàng nào",
+   "App tự xếp bill vào cửa hàng đã lưu khi tên cửa hàng có trong tên người nhận hoặc nội dung bill; không tự tạo cửa hàng"
+  ]
+ },
+ {
   "at": "2026-12-15T10:39:56Z",
   "sha": "c59124211e6bb534beb144e1e26f270b44b7c1b3",
   "items": [
