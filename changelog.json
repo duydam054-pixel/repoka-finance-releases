@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-15T10:15:56Z",
+  "sha": "e673e17b3594a5b8c551743334955a1f657c2a7d",
+  "items": [
+   "Thẻ ở Tổng quan và các màn Chương trình tích lũy ghi rõ \"Dữ liệu mẫu\"",
+   "Bấm cửa hàng thì xổ ra tất cả chương trình ngay trong danh sách",
+   "Dòng nhắc trong app cho chương trình còn 15 ngày hoặc ít hơn"
+  ]
+ },
+ {
+  "at": "2026-12-15T10:07:27Z",
+  "sha": "f928eb2061bd32dffcdd731c256be4a1f7f1bda8",
+  "items": [
+   "Tổng quan có thẻ \"Chương trình tích lũy\" dưới Chi theo nhóm",
+   "Danh sách cửa hàng, mở rộng chương trình, mục Đã hết hạn",
+   "Chi tiết cửa hàng nhiều mốc, tiến độ, nhập ngày hoặc chụp thời gian"
+  ]
+ },
+ {
   "at": "2026-12-14T14:09:35Z",
   "sha": "1baa7c0cfeb92794153bdafd1c1b3cb0e7717926",
   "items": [
