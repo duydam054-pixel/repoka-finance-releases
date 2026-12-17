@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-17T10:15:55Z",
+  "sha": "bc925b39f0178fe8d033627c73af2e3fcc897ae5",
+  "items": [
+   "Mới: tự lấy giao dịch từ thông báo VietinBank iPay, vào thẳng Chờ duyệt (Cài đặt > Thông báo ngân hàng)",
+   "Số dư không rời máy; thông báo chưa tách được vẫn vào Chờ duyệt với nhãn Cần soát",
+   "Mục Ghi thử thông báo để kiểm tra iPay gửi đủ nội dung"
+  ]
+ },
+ {
   "at": "2026-12-15T10:54:43Z",
   "sha": "5974f6a799242929d1e88091d2ef479057303fc8",
   "items": [
