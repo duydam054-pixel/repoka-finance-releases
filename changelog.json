@@ -1,5 +1,13 @@
 [
  {
+  "at": "2026-12-23T05:28:24Z",
+  "sha": "a35c900099ea71cfc7fb6dfaeffb324d9925f2f4",
+  "items": [
+   "Giao dịch từ thông báo ngân hàng được ghi cả khi chưa mở app hay vừa khởi động lại máy",
+   "Mở app sẽ tự lấy lại thông báo ngân hàng còn trên thanh thông báo"
+  ]
+ },
+ {
   "at": "2026-12-17T13:12:43Z",
   "sha": "53ffdccd91c6f00456fdae7c6683898b1360a340",
   "items": [
