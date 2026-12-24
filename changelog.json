@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-24T09:52:01Z",
+  "sha": "2d6a5518314a25bb53a6a60347310713c2ea9f87",
+  "items": [
+   "Đọc phiếu in siêu thị: số tiền tổng, ngày giờ, cửa hàng và từng món",
+   "Bấm Chi tiết bill để xem các món, ảnh đã chụp, sửa, xóa, thêm dòng món",
+   "Phiếu dài: chụp tiếp phần dưới hoặc chọn nhiều ảnh là Một bill dài"
+  ]
+ },
+ {
   "at": "2026-12-23T05:28:24Z",
   "sha": "a35c900099ea71cfc7fb6dfaeffb324d9925f2f4",
   "items": [
